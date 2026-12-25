@@ -13,10 +13,13 @@
 #     rtw89/WFO、FXS 仍由机型 DEVICE_PACKAGES 按硬件能力自动并入。
 
 # ---------------------------------------------------------------
-# 网络唤醒；frp / ZeroTier 显式禁止进入固件
+# 网络唤醒 + UPnP；frp / ZeroTier 显式禁止进入固件
 luci-app-wol
 etherwake
 luci-i18n-wol-zh-cn
+miniupnpd
+luci-app-upnp
+luci-i18n-upnp-zh-cn
 !frpc
 !luci-app-frpc
 !luci-i18n-frpc-zh-cn
@@ -56,8 +59,6 @@ ucode-mod-lua
 !dnsmasq_full_ipset
 dnsmasq
 ip-full
-luci-app-upnp
-luci-i18n-upnp-zh-cn
 kmod-nft-bridge
 kmod-tun
 kmod-sched-cake
