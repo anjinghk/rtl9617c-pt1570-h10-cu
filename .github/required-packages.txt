@@ -17,7 +17,7 @@
 luci-app-wol
 etherwake
 luci-i18n-wol-zh-cn
-miniupnpd
+miniupnpd-nftables
 luci-app-upnp
 luci-i18n-upnp-zh-cn
 !frpc
