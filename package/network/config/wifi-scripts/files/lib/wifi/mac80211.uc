@@ -77,10 +77,7 @@ for (let phy_name, phy in wlan) {
 		let width = band.max_width;
 		if (band_name == "2G")
 			width = 20;
-		else if (band_name == "5G") {
-			if (width > 160)
-				width = 160;
-		} else if (width > 80)
+		else if (width > 80)
 			width = 80;
 
 		let htmode = filter(htmode_order, (m) => band[lc(m)])[0];
@@ -124,12 +121,14 @@ for (let phy_name, phy in wlan) {
 		if (length(info.radios) > 0)
 			id += `\nset ${s}.radio='${radio.index}'`;
 
+		let legacy_rates = band_name == '2g' ? `\nset ${s}.legacy_rates='1'` : '';
+
 		print(`set ${s}=wifi-device
 set ${s}.type='mac80211'
 set ${s}.${id}
 set ${s}.band='${band_name}'
 set ${s}.channel='${channel}'
-set ${s}.htmode='${htmode}'
+set ${s}.htmode='${htmode}'${legacy_rates}
 set ${s}.country='${country || ''}'
 set ${s}.num_global_macaddr='${num_global_macaddr || ''}'
 
