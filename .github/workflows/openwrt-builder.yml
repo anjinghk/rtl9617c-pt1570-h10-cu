@@ -14,7 +14,9 @@ name: Realtek Taurus ImmortalWrt Builder
 on:
   push:
     branches:
-      - '**'
+      - 'master'
+    paths-ignore:
+      - '**.md'
   repository_dispatch:
   workflow_dispatch:
     inputs:
@@ -28,7 +30,7 @@ on:
       profile:
         description: '机型（常用机型直接选；all=全部机型）'
         required: true
-        default: 'youhua_pt1500_h10_2p5g'
+        default: 'youhua_pt1570_h10_cu_2p5g'
         type: choice
         options:
           # ---- taurus (RTL9617C / RTL9615C / RTL9607DM) ----
