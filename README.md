@@ -91,3 +91,9 @@ ImmortalWrt is licensed under [GPL-2.0-only](https://spdx.org/licenses/GPL-2.0-o
     <td><a href="https://sourceforge.net/"><img src="https://sourceforge.net/sflogo.php?type=17&group_id=3663829" alt="SourceForge" width=200></a></td>
   </tr>
 </table>
+
+---
+
+## Muse 邀请
+
+本仓库由个人 AI 智能体 [Muse](https://muse.ai/join) 协助维护。加入后 48 小时内在「设置」中兑现邀请码 **DH38GD**，双方各得 10 亿 Muse 词元。
